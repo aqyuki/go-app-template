@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM golang:1.27.4 AS build
+FROM golang:1.27.5 AS build
 
 ENV CGO_ENABLED=0
 
